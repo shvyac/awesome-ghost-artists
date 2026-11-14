@@ -202,7 +202,7 @@
 
 ## 生成ツール
 
-こうした曲を作れる AI ツールをまとめています。商用のテキスト→楽曲生成(Suno v6、Lyria 3.5、ElevenLabs Music、Mureka など)、GitHub のオープンソースモデル(ACE-Step 1.5、YuE2、MiniMax Music 3 など)、AI 歌声合成(Synthesizer V、VOCALOID7、NEUTRINO、VoiSona など)、仕上げ用のツール。→ **[TOOLS.ja.md](TOOLS.ja.md)**
+こうした曲を作れる AI ツールをまとめています。商用のテキスト→楽曲生成(Suno v6、Lyria 3.5、ElevenLabs Music、Mureka など)、GitHub のオープンソースモデル(ACE-Step 1.5、YuE2、MiniMax Music 3、audio.cpp など)、AI 歌声合成(Synthesizer V、VOCALOID7、NEUTRINO、VoiSona など)、仕上げ用のツール。→ **[TOOLS.ja.md](TOOLS.ja.md)**
 
 ---
 
@@ -264,7 +264,7 @@ A/B/C に加えて、分かるときだけ付ける:
 
 ---
 
-*最終更新: 2026-10-27*
+*最終更新: 2026-11-14*
 
 ---
 
@@ -287,6 +287,7 @@ A/B/C に加えて、分かるときだけ付ける:
 - [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90)
 - [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90)
 - [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90)
 - [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90)
 - [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90)
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90)

@@ -202,7 +202,7 @@ Male vocals in Kansai-ben about pride, work, marriage and not giving up. Covers 
 
 ## Generation tools
 
-Which AI tools can make songs like these: commercial text-to-song (Suno v6, Lyria 3.5, ElevenLabs Music, Mureka…), open-source models on GitHub (ACE-Step 1.5, YuE2, MiniMax Music 3…), AI singing synths (Synthesizer V, VOCALOID7, NEUTRINO, VoiSona…), and post-production. → **[TOOLS.md](TOOLS.md)**
+Which AI tools can make songs like these: commercial text-to-song (Suno v6, Lyria 3.5, ElevenLabs Music, Mureka…), open-source models on GitHub (ACE-Step 1.5, YuE2, MiniMax Music 3, audio.cpp…), AI singing synths (Synthesizer V, VOCALOID7, NEUTRINO, VoiSona…), and post-production. → **[TOOLS.md](TOOLS.md)**
 
 ---
 
@@ -264,7 +264,7 @@ Community-maintained discovery list of Apple Music and Spotify links. Scenes mov
 
 ---
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-11-14*
 
 ---
 
@@ -287,6 +287,7 @@ All curated lists maintained by [shvyac](https://github.com/shvyac):
 - [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90)
 - [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90)
 - [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90)
 - [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90)
 - [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90)
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90)
