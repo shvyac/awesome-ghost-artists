@@ -2,7 +2,7 @@
 
 [日本語版はこちら / Japanese](TOOLS.ja.md) · [← Artist list](README.md)
 
-AI tools that can make songs like the ones in this list: vocal J-pop and love songs, ragga and street tracks, and Wa-rock or ritual ambient. The tools are grouped by what they do. Status is **as of 2026-11-14**. Plans, licenses and model versions change often, so check each tool's own terms before you release anything commercially. ⭐ badges show live GitHub star counts (via shields.io); release badges show the date of the latest GitHub release (YYYY/MM/DD, as of the last refresh); last-commit badges show live commit activity (via shields.io).
+AI tools that can make songs like the ones in this list: vocal J-pop and love songs, ragga and street tracks, and Wa-rock or ritual ambient. The tools are grouped by what they do. Status is **as of 2026-12-01**. Plans, licenses and model versions change often, so check each tool's own terms before you release anything commercially. ⭐ badges show live GitHub star counts (via shields.io); release badges show the date of the latest GitHub release (YYYY/MM/DD, as of the last refresh); last-commit badges show live commit activity (via shields.io).
 
 Legend: 🎤 vocals · 🎹 instrumental only · 🇯🇵 Japanese lyrics confirmed or widely used · 💻 runs locally · ☁️ cloud service
 
@@ -29,7 +29,7 @@ Most tracks in this list were probably made with one of these.
 | [AIVA](https://www.aiva.ai) | 🎹☁️ | Orchestral and cinematic. You own the copyright only on the Pro plan. |
 | [SOUNDRAW](https://soundraw.io) | 🎹☁️ | From Tokyo. Royalty-free BGM with a perpetual license. |
 | [Mubert](https://mubert.com) | 🎹☁️ | API and creator plans. Creator output cannot go to streaming services. |
-| [Beatoven.ai](https://www.beatoven.ai) ![New](https://img.shields.io/badge/-NEW-red?style=flat) | 🎹☁️ | From India. Royalty-free BGM for videos and podcasts. Its Maestro model is trained on licensed music, with payouts to contributing artists. |
+| [Beatoven.ai](https://www.beatoven.ai) | 🎹☁️ | From India. Royalty-free BGM for videos and podcasts. Its Maestro model is trained on licensed music, with payouts to contributing artists. |
 
 ## 3. Open-source song generation (GitHub / local)
 
@@ -44,7 +44,7 @@ Most tracks in this list were probably made with one of these.
 | SongBloom | 🎤💻 | see model card | Needs a reference audio clip. The official GitHub repo (tencent-ailab/SongBloom) returns 404 as of 2026-10-10. |
 | [InspireMusic / FunMusic](https://github.com/QwenAudio/FunMusic) ![GitHub stars](https://img.shields.io/github/stars/QwenAudio/FunMusic?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/QwenAudio/FunMusic?style=flat) | 🎹💻 | Apache 2.0 | Instrumental only. The repo moved from FunAudioLLM/InspireMusic to QwenAudio/FunMusic (no code pushes since 2025-05). |
 | [MusicGen (AudioCraft)](https://github.com/facebookresearch/audiocraft) ![GitHub stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/facebookresearch/audiocraft?style=flat) | 🎹💻 | MIT code / CC BY-NC weights | Classic text-to-music baseline. |
-| [audio.cpp](https://github.com/0xShug0/audio.cpp) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/0xShug0/audio.cpp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/0xShug0/audio.cpp?style=flat) | 🎤💻 | Own license (weights keep their original licenses) | Pure C++ (ggml) engine for 140+ audio model families with no Python. Runs ACE-Step 1.5, YuE2, HeartMuLa, MiniMax Music 3 and Stable Audio 3 locally on CUDA, Vulkan, Apple Silicon, Intel (SYCL) and in the browser (WebGPU), with a WebUI and server API. |
+| [audio.cpp](https://github.com/0xShug0/audio.cpp) ![GitHub stars](https://img.shields.io/github/stars/0xShug0/audio.cpp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/0xShug0/audio.cpp?style=flat) | 🎤💻 | Own license (weights keep their original licenses) | Pure C++ (ggml) engine for 140+ audio model families with no Python. Runs ACE-Step 1.5, YuE2, HeartMuLa, MiniMax Music 3 and Stable Audio 3 locally on CUDA, Vulkan, Apple Silicon, Intel (SYCL) and in the browser (WebGPU), with a WebUI and server API. |
 
 ## 4. AI singers / singing voice synthesis
 
@@ -56,6 +56,7 @@ For "AI singer" personas such as 音奏羽アリナ, Cyana and MINORI. You can w
 | [VOCALOID7 / VOCALOID6](https://www.vocaloid.com) | 🎤🇯🇵💻 | Yamaha. The original vocal synth, with AI voicebanks. **[VOCALOID7](https://www.vocaloid.com/news/news_47) released 2026-11-11** (announced 2026-10-09; bundled "asa" voicebank and AI Megpoid). VOCALOID6 is at 6.13.2. |
 | [ACE Studio](https://acestudio.ai) | 🎤🇯🇵💻 | AI singing with many licensed voices. Now ACE Studio 2.0. |
 | [NEUTRINO](https://studio-neutrino.com) | 🎤🇯🇵💻 | Free Japanese neural singing synthesis. NEUTRINO Tau v3.2.5 (2026-10-09); a web version, Neutrino Orbit, is in alpha testing. |
+| [OpenUtau](https://github.com/openutau/OpenUtau) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/openutau/OpenUtau?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/openutau/OpenUtau?style=flat) | 🎤🇯🇵💻 | Free, open-source successor to UTAU (MIT). Supports classic UTAU voicebanks and DiffSinger AI voicebanks, with Japanese phonemizers and a plugin system. Desktop for Windows, macOS and Linux. |
 | [VoiSona](https://voisona.com/) | 🎤🇯🇵💻 | Techno-Speech. Japanese AI singing synthesis, also runs as a VST3/AU plugin. The editor and the 知声 voice are free; other voices are paid. |
 | [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ![GitHub stars](https://img.shields.io/github/stars/RVC-Project/Retrieval-based-Voice-Conversion-WebUI?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/RVC-Project/Retrieval-based-Voice-Conversion-WebUI?style=flat) | 🎤💻 | Open-source voice conversion. Only use voices you have rights to. |
 | [Seed-VC](https://github.com/Plachtaa/seed-vc) ![GitHub stars](https://img.shields.io/github/stars/Plachtaa/seed-vc?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Plachtaa/seed-vc?style=flat) | 🎤💻 | Zero-shot voice and singing conversion. The repo is now archived (read-only). |
@@ -87,4 +88,4 @@ Since 2026-10-14, [YouTube Music labels songs created primarily with generative 
 
 ---
 
-*Last updated: 2026-11-14*
+*Last updated: 2026-12-01*
