@@ -2,7 +2,7 @@
 
 [English](TOOLS.md) · [← アーティスト一覧](README.ja.md)
 
-このリストにあるような曲を作れる AI ツールを、用途別にまとめています。対象はボーカル入りの J-POP や恋愛曲、ラガ／ストリート、和ロック、儀式アンビエントなどです。情報は **2026-12-01 時点** のものです。プランやライセンス、モデルのバージョンはよく変わるので、商用で配信する前には必ず各ツールの規約を確認してください。⭐ バッジは GitHub のスター数をリアルタイム表示します(shields.io)。release バッジは GitHub の最新リリース日(YYYY/MM/DD、最終更新時点)を示します。last commit バッジは最新コミット日をリアルタイム表示します(shields.io)。
+このリストにあるような曲を作れる AI ツールを、用途別にまとめています。対象はボーカル入りの J-POP や恋愛曲、ラガ／ストリート、和ロック、儀式アンビエントなどです。情報は **2026-12-01 時点** のものです。プランやライセンス、モデルのバージョンはよく変わるので、商用で配信する前には必ず各ツールの規約を確認してください。バッジは GitHub の統計(⭐ スター数・最新リリース日 YYYY/MM/DD・最終コミット)を示し、[shvyac/b](https://github.com/shvyac/b) が毎日更新します。
 
 凡例: 🎤 ボーカル対応 · 🎹 インストのみ · 🇯🇵 日本語歌詞の対応を確認済み、または日本語での利用が多い · 💻 ローカル実行 · ☁️ クラウド
 
@@ -35,16 +35,16 @@
 
 | モデル | | ライセンス | メモ |
 | --- | --- | --- | --- |
-| [ACE-Step 1.5](https://github.com/ace-step/ACE-Step-1.5) ![GitHub stars](https://img.shields.io/github/stars/ace-step/ACE-Step-1.5?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ace-step/ACE-Step-1.5?style=flat) | 🎤🇯🇵💻 | MIT | 歌詞は50以上の言語に対応。VRAM 6GB 程度から動く。最長10分。LoRA 学習に対応。Mac・AMD・CUDA で動作。2026-04 に XL(4B)を追加。 |
-| [YuE / YuE2](https://github.com/multimodal-art-projection/YuE) ![GitHub stars](https://img.shields.io/github/stars/multimodal-art-projection/YuE?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/multimodal-art-projection/YuE?style=flat) | 🎤🇯🇵💻 | コードは Apache 2.0(YuE)、YuE2-3B の重みは CC BY-NC 4.0 | 英語・中国語・**日本語**・韓国語に対応。VRAM を多く使う(24GB 以上)。2026-09 に [YuE2-3B](https://huggingface.co/m-a-p/YuE2-3B) を公開(記号的プランニング、ゼロショットカバー、エージェント的編集)。モデルカードの対応言語は中国語・英語のみで、YuE2 の日本語対応は未確認。コミュニティ製の LoRA や GGUF が多い。 |
+| [ACE-Step 1.5](https://github.com/ace-step/ACE-Step-1.5) ![](https://shvyac.github.io/b/ace-step/ACE-Step-1.5.svg) | 🎤🇯🇵💻 | MIT | 歌詞は50以上の言語に対応。VRAM 6GB 程度から動く。最長10分。LoRA 学習に対応。Mac・AMD・CUDA で動作。2026-04 に XL(4B)を追加。 |
+| [YuE / YuE2](https://github.com/multimodal-art-projection/YuE) ![](https://shvyac.github.io/b/multimodal-art-projection/YuE.svg) | 🎤🇯🇵💻 | コードは Apache 2.0(YuE)、YuE2-3B の重みは CC BY-NC 4.0 | 英語・中国語・**日本語**・韓国語に対応。VRAM を多く使う(24GB 以上)。2026-09 に [YuE2-3B](https://huggingface.co/m-a-p/YuE2-3B) を公開(記号的プランニング、ゼロショットカバー、エージェント的編集)。モデルカードの対応言語は中国語・英語のみで、YuE2 の日本語対応は未確認。コミュニティ製の LoRA や GGUF が多い。 |
 | [SongGeneration / LeVo 2](https://huggingface.co/tencent/SongGeneration) | 🎤💻 | Tencent 独自(非商用のみ) | 音質が高い。VRAM 10GB 以上が目安。GitHub リポジトリ(tencent-ailab/SongGeneration)は 2026-10-10 時点で 404 のため、Hugging Face の重みにリンク。 |
-| [HeartMuLa](https://github.com/HeartMuLa/heartlib) ![GitHub stars](https://img.shields.io/github/stars/HeartMuLa/heartlib?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/HeartMuLa/heartlib?style=flat) | 🎤💻 | Apache 2.0 | 2026年の多言語対応の楽曲生成モデル。 |
-| [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) ![GitHub stars](https://img.shields.io/github/stars/ASLP-lab/DiffRhythm?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/ASLP-lab/DiffRhythm?style=flat) | 🎤💻 | Apache 2.0 | 拡散モデルで1曲を丸ごと高速に生成する。 |
-| [MiniMax Music 3](https://github.com/MiniMax-AI/MiniMax-Music3) ![GitHub stars](https://img.shields.io/github/stars/MiniMax-AI/MiniMax-Music3?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MiniMax-AI/MiniMax-Music3?style=flat) | 🎤🇯🇵💻 | MiniMax-Music3 Community License | 2026-08-13 公開のオープンウェイト歌詞→楽曲生成モデル([重み](https://huggingface.co/MiniMaxAI/MiniMax-Music3))。最長5分、32kHz ステレオ。日本語ボーカルの生成が報告されている。商用利用の前に独自ライセンスを確認すること。 |
+| [HeartMuLa](https://github.com/HeartMuLa/heartlib) ![](https://shvyac.github.io/b/HeartMuLa/heartlib.svg) | 🎤💻 | Apache 2.0 | 2026年の多言語対応の楽曲生成モデル。 |
+| [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) ![](https://shvyac.github.io/b/ASLP-lab/DiffRhythm.svg) | 🎤💻 | Apache 2.0 | 拡散モデルで1曲を丸ごと高速に生成する。 |
+| [MiniMax Music 3](https://github.com/MiniMax-AI/MiniMax-Music3) ![](https://shvyac.github.io/b/MiniMax-AI/MiniMax-Music3.svg) | 🎤🇯🇵💻 | MiniMax-Music3 Community License | 2026-08-13 公開のオープンウェイト歌詞→楽曲生成モデル([重み](https://huggingface.co/MiniMaxAI/MiniMax-Music3))。最長5分、32kHz ステレオ。日本語ボーカルの生成が報告されている。商用利用の前に独自ライセンスを確認すること。 |
 | SongBloom | 🎤💻 | モデルカード参照 | 参照用の音声が必要。公式 GitHub リポジトリ(tencent-ailab/SongBloom)は 2026-10-10 時点で 404。 |
-| [InspireMusic / FunMusic](https://github.com/QwenAudio/FunMusic) ![GitHub stars](https://img.shields.io/github/stars/QwenAudio/FunMusic?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/QwenAudio/FunMusic?style=flat) | 🎹💻 | Apache 2.0 | インストのみ。リポジトリは FunAudioLLM/InspireMusic から QwenAudio/FunMusic に移転(2025-05 以降コードの更新なし)。 |
-| [MusicGen (AudioCraft)](https://github.com/facebookresearch/audiocraft) ![GitHub stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/facebookresearch/audiocraft?style=flat) | 🎹💻 | コードは MIT、重みは CC BY-NC | テキスト→音楽生成の定番ベースライン。 |
-| [audio.cpp](https://github.com/0xShug0/audio.cpp) ![GitHub stars](https://img.shields.io/github/stars/0xShug0/audio.cpp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/0xShug0/audio.cpp?style=flat) | 🎤💻 | 独自ライセンス(モデルの重みは元のライセンスに従う) | Python 不要の純 C++(ggml)推論エンジンで、140以上の音声モデルファミリーに対応。ACE-Step 1.5、YuE2、HeartMuLa、MiniMax Music 3、Stable Audio 3 をローカルで動かせる。CUDA・Vulkan・Apple Silicon・Intel(SYCL)・ブラウザ(WebGPU)で動作し、WebUI とサーバー API もある。 |
+| [InspireMusic / FunMusic](https://github.com/QwenAudio/FunMusic) ![](https://shvyac.github.io/b/QwenAudio/FunMusic.svg) | 🎹💻 | Apache 2.0 | インストのみ。リポジトリは FunAudioLLM/InspireMusic から QwenAudio/FunMusic に移転(2025-05 以降コードの更新なし)。 |
+| [MusicGen (AudioCraft)](https://github.com/facebookresearch/audiocraft) ![](https://shvyac.github.io/b/facebookresearch/audiocraft.svg) | 🎹💻 | コードは MIT、重みは CC BY-NC | テキスト→音楽生成の定番ベースライン。 |
+| [audio.cpp](https://github.com/0xShug0/audio.cpp) ![](https://shvyac.github.io/b/0xShug0/audio.cpp.svg) | 🎤💻 | 独自ライセンス(モデルの重みは元のライセンスに従う) | Python 不要の純 C++(ggml)推論エンジンで、140以上の音声モデルファミリーに対応。ACE-Step 1.5、YuE2、HeartMuLa、MiniMax Music 3、Stable Audio 3 をローカルで動かせる。CUDA・Vulkan・Apple Silicon・Intel(SYCL)・ブラウザ(WebGPU)で動作し、WebUI とサーバー API もある。 |
 
 ## 4. AIシンガー／歌声合成
 
@@ -56,17 +56,17 @@
 | [VOCALOID7 / VOCALOID6](https://www.vocaloid.com) | 🎤🇯🇵💻 | ヤマハ製。歌声合成の元祖で、AI ボイスバンクもある。**[VOCALOID7](https://www.vocaloid.com/news/news_47) を 2026-11-11 に発売**(2026-10-09 発表。ボイスバンク「asa」と AI Megpoid を同梱)。VOCALOID6 は 6.13.2。 |
 | [ACE Studio](https://acestudio.ai) | 🎤🇯🇵💻 | 権利処理済みのボイスが多い AI 歌声合成。現在は ACE Studio 2.0。 |
 | [NEUTRINO](https://studio-neutrino.com) | 🎤🇯🇵💻 | 無料で使える日本語の AI 歌声合成。NEUTRINO Tau v3.2.5(2026-10-09)。Web 版「Neutrino Orbit」をα版でテスト中。 |
-| [OpenUtau](https://github.com/openutau/OpenUtau) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/openutau/OpenUtau?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/openutau/OpenUtau?style=flat) | 🎤🇯🇵💻 | UTAU の後継となる無料のオープンソース歌声合成ソフト(MIT)。従来の UTAU 音源と DiffSinger の AI 音源の両方に対応し、日本語フォネマイザーやプラグインも使える。Windows / macOS / Linux 対応。 |
+| [OpenUtau](https://github.com/openutau/OpenUtau) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/openutau/OpenUtau.svg) | 🎤🇯🇵💻 | UTAU の後継となる無料のオープンソース歌声合成ソフト(MIT)。従来の UTAU 音源と DiffSinger の AI 音源の両方に対応し、日本語フォネマイザーやプラグインも使える。Windows / macOS / Linux 対応。 |
 | [VoiSona](https://voisona.com/) | 🎤🇯🇵💻 | テクノスピーチ製の日本語 AI 歌声合成。VST3/AU プラグインとしても動く。エディタと「知声」ボイスは無料、他のボイスは有料。 |
-| [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ![GitHub stars](https://img.shields.io/github/stars/RVC-Project/Retrieval-based-Voice-Conversion-WebUI?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/RVC-Project/Retrieval-based-Voice-Conversion-WebUI?style=flat) | 🎤💻 | オープンソースの声質変換。自分に権利がある声にだけ使うこと。 |
-| [Seed-VC](https://github.com/Plachtaa/seed-vc) ![GitHub stars](https://img.shields.io/github/stars/Plachtaa/seed-vc?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Plachtaa/seed-vc?style=flat) | 🎤💻 | 事前学習なしで話し声・歌声を変換できる。リポジトリはアーカイブ済み(読み取り専用)。 |
-| [SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) ![GitHub stars](https://img.shields.io/github/stars/Soul-AILab/SoulX-Singer?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Soul-AILab/SoulX-Singer?style=flat) | 🎤💻 | F0 や MIDI で制御するオープンソース(Apache-2.0)のゼロショット歌声合成(2026-02)。歌声変換(SVC)モデルもある。対応言語は中国語・英語・広東語(日本語は未記載)。 |
+| [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) ![](https://shvyac.github.io/b/RVC-Project/Retrieval-based-Voice-Conversion-WebUI.svg) | 🎤💻 | オープンソースの声質変換。自分に権利がある声にだけ使うこと。 |
+| [Seed-VC](https://github.com/Plachtaa/seed-vc) ![](https://shvyac.github.io/b/Plachtaa/seed-vc.svg) | 🎤💻 | 事前学習なしで話し声・歌声を変換できる。リポジトリはアーカイブ済み(読み取り専用)。 |
+| [SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) ![](https://shvyac.github.io/b/Soul-AILab/SoulX-Singer.svg) | 🎤💻 | F0 や MIDI で制御するオープンソース(Apache-2.0)のゼロショット歌声合成(2026-02)。歌声変換(SVC)モデルもある。対応言語は中国語・英語・広東語(日本語は未記載)。 |
 
 ## 5. 仕上げ・配信
 
 | ツール | 役割 |
 | --- | --- |
-| [Demucs](https://github.com/adefossez/demucs) ![GitHub stars](https://img.shields.io/github/stars/adefossez/demucs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/adefossez/demucs?style=flat) / [UVR](https://github.com/Anjok07/ultimatevocalremovergui) ![GitHub stars](https://img.shields.io/github/stars/Anjok07/ultimatevocalremovergui?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2023%2F09%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Anjok07/ultimatevocalremovergui?style=flat) | パートごとの分離(オープンソース)。元の facebookresearch/demucs はアーカイブ済みで、作者本人が adefossez/demucs で保守している。 |
+| [Demucs](https://github.com/adefossez/demucs) ![](https://shvyac.github.io/b/adefossez/demucs.svg) / [UVR](https://github.com/Anjok07/ultimatevocalremovergui) ![](https://shvyac.github.io/b/Anjok07/ultimatevocalremovergui.svg) | パートごとの分離(オープンソース)。元の facebookresearch/demucs はアーカイブ済みで、作者本人が adefossez/demucs で保守している。 |
 | [Moises](https://moises.ai) | パート分離、コード検出、歌詞の書き起こし。Moises Studio を加えた「クリエイティブスイート」に拡大。 |
 | [LANDR](https://www.landr.com) | AI マスタリング＋配信 |
 | [TuneCore Japan](https://www.tunecore.co.jp) | 配信代行。**de〜ku** がここで「AIミュージッククリエイター」と名乗っている。 |
